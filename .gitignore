@@ -8,6 +8,8 @@ __pycache__/
 venv/
 .venv/
 
+.streamlit/secrets.toml
+
 # Generated model files
 models/
 *.pkl
